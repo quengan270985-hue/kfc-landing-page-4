@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gà rán không xương KFC">
+  <defs>
+    <linearGradient id="tenderGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd166"/>
+      <stop offset="60%" stop-color="#e58c24"/>
+      <stop offset="100%" stop-color="#b8590b"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.08"/>
+  <ellipse cx="200" cy="222" rx="146" ry="38" fill="#ffffff" stroke="#dedede" stroke-width="3"/>
+  <ellipse cx="200" cy="218" rx="116" ry="26" fill="#f7f7f7"/>
+  <!-- 3 Golden Chicken Tenders -->
+  <g stroke="#7a3405" stroke-width="4" stroke-linejoin="round">
+    <path d="M122 184 C112 162 152 110 178 106 C198 104 204 126 186 156 C168 186 134 202 122 184 Z" fill="url(#tenderGold)"/>
+    <path d="M178 194 C168 174 200 116 226 112 C248 108 254 134 236 164 C218 194 190 212 178 194 Z" fill="url(#tenderGold)"/>
+    <path d="M226 196 C214 176 250 128 276 124 C296 122 298 148 278 176 C260 202 236 212 226 196 Z" fill="url(#tenderGold)"/>
+  </g>
+  <!-- Dipping sauce cup -->
+  <ellipse cx="130" cy="204" rx="28" ry="11" fill="#ffffff" stroke="#cccccc" stroke-width="2.5"/>
+  <ellipse cx="130" cy="202" rx="22" ry="7" fill="#e4002b"/>
+  <!-- Crispy highlights -->
+  <circle cx="170" cy="138" r="5" fill="#ffe699" opacity="0.8"/>
+  <circle cx="222" cy="146" r="5.5" fill="#ffe699" opacity="0.8"/>
+  <circle cx="268" cy="154" r="4.5" fill="#ffe699" opacity="0.8"/>
+</svg>

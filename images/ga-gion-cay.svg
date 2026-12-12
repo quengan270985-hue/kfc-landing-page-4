@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gà giòn cay KFC">
+  <defs>
+    <linearGradient id="spicyCrust" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8a3d"/>
+      <stop offset="55%" stop-color="#df4d16"/>
+      <stop offset="100%" stop-color="#a82807"/>
+    </linearGradient>
+    <linearGradient id="spicyLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffa952"/>
+      <stop offset="100%" stop-color="#e35619"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.09"/>
+  <ellipse cx="200" cy="224" rx="146" ry="38" fill="#ffffff" stroke="#dedede" stroke-width="3"/>
+  <ellipse cx="200" cy="220" rx="116" ry="26" fill="#f7f7f7"/>
+  <!-- Spicy thigh piece -->
+  <path d="M120 155 C118 112 175 94 228 112 C264 125 278 158 260 186 C240 214 166 214 134 190 C122 180 120 168 120 155 Z" fill="url(#spicyCrust)" stroke="#731a04" stroke-width="4"/>
+  <!-- Spicy drumstick -->
+  <g transform="rotate(14 235 160)">
+    <path d="M272 152 L316 146 C324 140 332 146 327 154 C333 160 326 170 318 166 L273 166 Z" fill="#fff6e5" stroke="#731a04" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M158 158 C158 128 212 122 252 138 C272 146 284 150 284 160 C284 170 270 176 248 182 C206 194 158 186 158 158 Z" fill="url(#spicyLight)" stroke="#731a04" stroke-width="4"/>
+  </g>
+  <!-- Chili flakes & crispy dots -->
+  <circle cx="170" cy="144" r="5" fill="#ffd28a" opacity="0.8"/>
+  <circle cx="195" cy="172" r="6" fill="#8f1d04" opacity="0.55"/>
+  <circle cx="222" cy="148" r="4.5" fill="#ffd28a" opacity="0.8"/>
+  <!-- Red chili accent -->
+  <path d="M98 196 C110 178 134 174 144 186 C132 198 112 204 98 196 Z" fill="#e4002b" stroke="#7a0016" stroke-width="2.5"/>
+  <path d="M142 184 Q149 175 154 178" fill="none" stroke="#2f8f2f" stroke-width="3" stroke-linecap="round"/>
+</svg>

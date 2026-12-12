@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Khoai tây nghiền KFC">
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.08"/>
+  <ellipse cx="200" cy="242" rx="84" ry="14" fill="#000000" opacity="0.1"/>
+  <!-- Bowl -->
+  <path d="M108 148 L292 148 L268 228 C258 242 232 246 200 246 C168 246 142 242 132 228 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M114 162 L286 162 L280 182 L120 182 Z" fill="#e4002b"/>
+  <!-- Mashed potato mound -->
+  <path d="M122 148 C126 102 162 84 200 84 C238 84 274 102 278 148 Z" fill="#fff3cc" stroke="#d9bc75" stroke-width="3.5"/>
+  <!-- Gravy sauce on top -->
+  <path d="M148 118 C164 96 236 96 252 118 C256 128 240 134 226 130 C216 127 210 144 198 142 C188 140 182 126 170 130 C156 134 144 128 148 118 Z" fill="#8f4c1a" stroke="#5e2e0c" stroke-width="3"/>
+  <!-- Parsley flakes -->
+  <circle cx="188" cy="108" r="3" fill="#4aa33e"/>
+  <circle cx="212" cy="112" r="3" fill="#4aa33e"/>
+</svg>

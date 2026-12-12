@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Cánh gà giòn cay KFC">
+  <defs>
+    <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb154"/>
+      <stop offset="55%" stop-color="#df6b16"/>
+      <stop offset="100%" stop-color="#a33906"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.08"/>
+  <ellipse cx="200" cy="224" rx="146" ry="38" fill="#ffffff" stroke="#dedede" stroke-width="3"/>
+  <ellipse cx="200" cy="220" rx="116" ry="26" fill="#f7f7f7"/>
+  <!-- Wing 1 (Back Left) -->
+  <path d="M110 170 C108 142 140 112 168 122 C188 129 196 144 218 148 C226 150 228 164 214 174 C194 188 158 192 132 188 C116 186 111 178 110 170 Z" fill="url(#wingGrad)" stroke="#752804" stroke-width="4"/>
+  <!-- Wing 2 (Back Right) -->
+  <path d="M198 148 C200 120 232 104 260 118 C280 128 292 154 282 172 C272 190 242 184 218 176 C202 170 197 160 198 148 Z" fill="url(#wingGrad)" stroke="#752804" stroke-width="4"/>
+  <!-- Wing 3 (Front Center) -->
+  <path d="M142 192 C142 166 178 144 212 154 C236 160 256 174 262 190 C266 202 246 212 216 212 C182 212 142 208 142 192 Z" fill="url(#wingGrad)" stroke="#752804" stroke-width="4"/>
+  <circle cx="152" cy="144" r="4.5" fill="#ffd894" opacity="0.8"/>
+  <circle cx="246" cy="142" r="5" fill="#ffd894" opacity="0.8"/>
+  <circle cx="202" cy="182" r="5.5" fill="#ffd894" opacity="0.8"/>
+  <circle cx="182" cy="192" r="4" fill="#8f2d04" opacity="0.5"/>
+</svg>

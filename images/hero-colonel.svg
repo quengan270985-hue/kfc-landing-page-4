@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-label="Ông già KFC và xô gà rán giòn cay">
+  <defs>
+    <linearGradient id="redBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e4002b"/>
+      <stop offset="100%" stop-color="#b80022"/>
+    </linearGradient>
+    <linearGradient id="chickenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4a236"/>
+      <stop offset="60%" stop-color="#d97719"/>
+      <stop offset="100%" stop-color="#b3540a"/>
+    </linearGradient>
+    <clipPath id="badgeClip">
+      <circle cx="320" cy="255" r="220"/>
+    </clipPath>
+  </defs>
+
+  <!-- Soft outer decorative ring -->
+  <circle cx="320" cy="255" r="238" fill="none" stroke="#e4002b" stroke-width="4" stroke-dasharray="14 10" opacity="0.35"/>
+
+  <!-- Main red badge backdrop -->
+  <circle cx="320" cy="255" r="220" fill="url(#redBg)"/>
+
+  <!-- Classic KFC vertical stripes inside badge -->
+  <g clip-path="url(#badgeClip)" opacity="0.16">
+    <rect x="145" y="30" width="42" height="450" fill="#ffffff"/>
+    <rect x="235" y="30" width="42" height="450" fill="#ffffff"/>
+    <rect x="325" y="30" width="42" height="450" fill="#ffffff"/>
+    <rect x="415" y="30" width="42" height="450" fill="#ffffff"/>
+  </g>
+
+  <!-- Decorative sparkle stars -->
+  <g fill="#ffffff" opacity="0.85">
+    <path d="M130 130 l6 14 14 6 -14 6 -6 14 -6-14 -14-6 14-6z"/>
+    <path d="M505 140 l5 11 11 5 -11 5 -5 11 -5-11 -11-5 11-5z"/>
+    <circle cx="495" cy="340" r="6"/>
+    <circle cx="135" cy="345" r="5"/>
+  </g>
+
+  <!-- Colonel Sanders Character -->
+  <g transform="translate(30, 10)">
+    <!-- White Suit Jacket & Shoulders -->
+    <path d="M165 445 C165 365 215 340 290 340 C365 340 415 365 415 445 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Lapels -->
+    <path d="M245 344 L290 420 L335 344" fill="#f2f2f2" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Shirt Collar -->
+    <polygon points="260,335 290,362 320,335 308,325 272,325" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Black String Tie (Signature KFC) -->
+    <g fill="#1b1b1b">
+      <ellipse cx="290" cy="360" rx="10" ry="7"/>
+      <path d="M282 363 L265 402 L277 406 L290 368 Z"/>
+      <path d="M298 363 L315 402 L303 406 L290 368 Z"/>
+      <path d="M284 356 L263 347 L268 364 Z"/>
+      <path d="M296 356 L317 347 L312 364 Z"/>
+    </g>
+
+    <!-- Neck -->
+    <rect x="270" y="300" width="40" height="36" rx="12" fill="#f6c7a8" stroke="#1f1f1f" stroke-width="4"/>
+
+    <!-- Ears -->
+    <ellipse cx="218" cy="235" rx="14" ry="20" fill="#f6c7a8" stroke="#1f1f1f" stroke-width="4"/>
+    <ellipse cx="362" cy="235" rx="14" ry="20" fill="#f6c7a8" stroke="#1f1f1f" stroke-width="4"/>
+
+    <!-- Head -->
+    <path d="M222 205 C222 145 358 145 358 205 L354 265 C350 302 322 322 290 322 C258 322 230 302 226 265 Z" fill="#f9d5bc" stroke="#1f1f1f" stroke-width="5"/>
+
+    <!-- White Hair -->
+    <path d="M215 215 C206 165 234 115 292 112 C345 109 374 155 365 215 C354 185 338 172 316 170 C304 169 294 176 286 177 C262 180 232 186 215 215 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Hair swoop lines -->
+    <path d="M250 142 C275 130 315 132 335 148" fill="none" stroke="#d0d0d0" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Eyebrows (white/gray) -->
+    <path d="M242 204 Q258 195 273 203" fill="none" stroke="#1f1f1f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M307 203 Q322 195 338 204" fill="none" stroke="#1f1f1f" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Eyes (smiling) -->
+    <path d="M248 228 Q258 220 268 228" fill="none" stroke="#1f1f1f" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M312 228 Q322 220 332 228" fill="none" stroke="#1f1f1f" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Signature Glasses -->
+    <g fill="none" stroke="#1b1b1b" stroke-width="5.5">
+      <rect x="236" y="210" width="44" height="34" rx="10"/>
+      <rect x="300" y="210" width="44" height="34" rx="10"/>
+      <line x1="280" y1="224" x2="300" y2="224"/>
+      <line x1="224" y1="222" x2="236" y2="224"/>
+      <line x1="344" y1="224" x2="356" y2="222"/>
+    </g>
+
+    <!-- Nose -->
+    <path d="M286 232 C282 248 282 254 290 256 C298 254 298 248 294 232" fill="#efb491" stroke="#1f1f1f" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="244" cy="256" rx="11" ry="6" fill="#e4002b" opacity="0.2"/>
+    <ellipse cx="336" cy="256" rx="11" ry="6" fill="#e4002b" opacity="0.2"/>
+
+    <!-- Smile -->
+    <path d="M266 276 Q290 293 314 276" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- White Mustache & Goatee -->
+    <path d="M290 260 C273 257 254 268 249 280 C264 282 280 274 290 269 C300 274 316 282 331 280 C326 268 307 257 290 260 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M276 293 L290 328 L304 293 Q290 300 276 293 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Fried Chicken Bucket (Foreground Bottom Right) -->
+  <g transform="translate(360, 315)">
+    <!-- Crispy Chicken pieces peeking out -->
+    <g stroke="#7a3204" stroke-width="3.5">
+      <ellipse cx="55" cy="48" rx="34" ry="26" transform="rotate(-18 55 48)" fill="url(#chickenGrad)"/>
+      <ellipse cx="105" cy="45" rx="34" ry="26" transform="rotate(15 105 45)" fill="url(#chickenGrad)"/>
+      <ellipse cx="80" cy="34" rx="36" ry="28" fill="url(#chickenGrad)"/>
+      <!-- Drumstick bone -->
+      <path d="M128 24 L145 10 C150 5 157 10 154 16 C159 18 156 26 149 25 L133 36 Z" fill="#fff6e8" stroke="#7a3204" stroke-width="3"/>
+    </g>
+
+    <!-- Bucket Body -->
+    <polygon points="15,58 145,58 128,175 32,175" fill="#ffffff" stroke="#1f1f1f" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Red Bucket Stripes -->
+    <polygon points="24,62 48,62 56,171 37,171" fill="#e4002b"/>
+    <polygon points="68,62 92,62 92,171 68,171" fill="#e4002b"/>
+    <polygon points="112,62 136,62 123,171 104,171" fill="#e4002b"/>
+    <!-- Bucket Rim -->
+    <rect x="8" y="48" width="144" height="16" rx="8" fill="#ffffff" stroke="#1f1f1f" stroke-width="4.5"/>
+  </g>
+</svg>

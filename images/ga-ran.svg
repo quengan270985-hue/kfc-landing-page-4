@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gà rán giòn rụm KFC">
+  <defs>
+    <linearGradient id="crust" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7b249"/>
+      <stop offset="55%" stop-color="#df7d1b"/>
+      <stop offset="100%" stop-color="#ae4c07"/>
+    </linearGradient>
+    <linearGradient id="crustLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffca68"/>
+      <stop offset="100%" stop-color="#e58922"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft background accent -->
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.08"/>
+
+  <!-- White serving plate -->
+  <ellipse cx="200" cy="222" rx="146" ry="38" fill="#ffffff" stroke="#dedede" stroke-width="3"/>
+  <ellipse cx="200" cy="218" rx="116" ry="26" fill="#f7f7f7"/>
+
+  <!-- Red checkered liner paper -->
+  <path d="M110 202 Q200 180 290 202 Q255 224 200 226 Q145 224 110 202 Z" fill="#e4002b" opacity="0.18"/>
+
+  <!-- Back Chicken Drumstick -->
+  <g transform="translate(15, -5) rotate(-14 210 155)">
+    <!-- Bone -->
+    <path d="M275 142 L316 138 C323 132 332 138 327 146 C333 151 327 162 318 157 L276 156 Z" fill="#fff6e5" stroke="#853c07" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Meat -->
+    <path d="M138 148 C138 112 195 104 242 122 C264 131 282 136 282 149 C282 162 262 168 238 176 C192 190 138 182 138 148 Z" fill="url(#crust)" stroke="#7a3405" stroke-width="4"/>
+    <!-- Crispy flakes -->
+    <circle cx="176" cy="136" r="6" fill="#ffcf70" opacity="0.7"/>
+    <circle cx="212" cy="154" r="5" fill="#9c4205" opacity="0.5"/>
+    <circle cx="195" cy="128" r="4" fill="#ffcf70" opacity="0.7"/>
+  </g>
+
+  <!-- Front Chicken Drumstick -->
+  <g transform="translate(-10, 12) rotate(12 185 165)">
+    <!-- Bone -->
+    <path d="M115 150 L72 146 C64 140 56 146 61 154 C55 160 61 170 70 165 L116 164 Z" fill="#fff6e5" stroke="#853c07" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Meat -->
+    <path d="M110 157 C110 144 128 138 150 129 C198 110 256 118 256 156 C256 194 198 202 152 186 C128 178 110 170 110 157 Z" fill="url(#crustLight)" stroke="#7a3405" stroke-width="4"/>
+    <!-- Crispy texture spots -->
+    <circle cx="210" cy="144" r="7" fill="#ffe194" opacity="0.75"/>
+    <circle cx="182" cy="166" r="6" fill="#b35109" opacity="0.45"/>
+    <circle cx="228" cy="164" r="5" fill="#b35109" opacity="0.45"/>
+    <circle cx="164" cy="142" r="4.5" fill="#ffe194" opacity="0.75"/>
+  </g>
+
+  <!-- Small crispy nugget/wing on side -->
+  <path d="M210 186 C210 165 262 162 272 186 C278 206 250 218 228 214 C214 211 210 200 210 186 Z" fill="url(#crust)" stroke="#7a3405" stroke-width="4"/>
+  <circle cx="236" cy="184" r="5" fill="#ffcf70" opacity="0.75"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Bánh trứng Egg Tart KFC">
+  <defs>
+    <linearGradient id="tartCrust" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2b24e"/>
+      <stop offset="100%" stop-color="#ba6816"/>
+    </linearGradient>
+    <linearGradient id="custard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe869"/>
+      <stop offset="100%" stop-color="#f5b822"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.08"/>
+  <ellipse cx="200" cy="232" rx="126" ry="30" fill="#ffffff" stroke="#dedede" stroke-width="3"/>
+  <!-- Egg tart outer pastry shell -->
+  <path d="M114 146 L286 146 L264 212 C258 224 232 230 200 230 C168 230 142 224 136 212 Z" fill="url(#tartCrust)" stroke="#7a3e08" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="146" rx="90" ry="32" fill="#f7c46a" stroke="#7a3e08" stroke-width="4"/>
+  <!-- Custard center -->
+  <ellipse cx="200" cy="146" rx="70" ry="23" fill="url(#custard)" stroke="#c78814" stroke-width="2.5"/>
+  <!-- Caramelized spots -->
+  <ellipse cx="182" cy="142" rx="14" ry="6" fill="#9c4808" opacity="0.65"/>
+  <ellipse cx="222" cy="152" rx="10" ry="4.5" fill="#9c4808" opacity="0.55"/>
+  <ellipse cx="208" cy="136" rx="8" ry="3.5" fill="#9c4808" opacity="0.5"/>
+</svg>

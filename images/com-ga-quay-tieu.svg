@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Cơm gà quay tiêu KFC">
+  <defs>
+    <linearGradient id="roastChicken" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c96518"/>
+      <stop offset="60%" stop-color="#9c3f09"/>
+      <stop offset="100%" stop-color="#692304"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.08"/>
+  <!-- Plate -->
+  <ellipse cx="200" cy="212" rx="146" ry="44" fill="#ffffff" stroke="#d9d9d9" stroke-width="3.5"/>
+  <ellipse cx="200" cy="208" rx="120" ry="32" fill="#f7f7f7"/>
+  <!-- Rice mound -->
+  <path d="M104 196 C104 148 144 128 176 128 C208 128 240 152 240 196 C210 210 136 210 104 196 Z" fill="#ffffff" stroke="#dddddd" stroke-width="3"/>
+  <circle cx="155" cy="152" r="2.5" fill="#d0d0d0"/>
+  <circle cx="176" cy="162" r="2.5" fill="#d0d0d0"/>
+  <circle cx="164" cy="176" r="2.5" fill="#d0d0d0"/>
+  <!-- Roasted Pepper Chicken Leg -->
+  <path d="M174 186 C168 156 196 122 236 124 C268 126 290 150 284 178 C278 202 246 210 212 206 C188 204 176 196 174 186 Z" fill="url(#roastChicken)" stroke="#4f1902" stroke-width="4"/>
+  <!-- Pepper specks -->
+  <g fill="#2b1206">
+    <circle cx="215" cy="152" r="2.5"/>
+    <circle cx="238" cy="144" r="2.5"/>
+    <circle cx="252" cy="166" r="2.5"/>
+    <circle cx="228" cy="176" r="2.5"/>
+  </g>
+  <!-- Fresh cucumber & tomato garnish -->
+  <ellipse cx="145" cy="206" rx="18" ry="10" fill="#68c958" stroke="#2f7a24" stroke-width="2.5"/>
+  <ellipse cx="268" cy="204" rx="16" ry="10" fill="#e4002b" stroke="#8a0019" stroke-width="2.5"/>
+</svg>

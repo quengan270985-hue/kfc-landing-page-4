@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Burger Tôm KFC">
+  <defs>
+    <linearGradient id="bunShrimp" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9c264"/>
+      <stop offset="100%" stop-color="#da8828"/>
+    </linearGradient>
+    <linearGradient id="shrimpPatty" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb240"/>
+      <stop offset="100%" stop-color="#e87917"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.08"/>
+  <ellipse cx="200" cy="246" rx="106" ry="16" fill="#000000" opacity="0.1"/>
+  <!-- Bottom bun -->
+  <path d="M112 198 L288 198 L282 222 C278 236 248 242 200 242 C152 242 122 236 118 222 Z" fill="url(#bunShrimp)" stroke="#7a3b08" stroke-width="4"/>
+  <!-- Golden shrimp patty -->
+  <rect x="104" y="160" width="192" height="38" rx="18" fill="url(#shrimpPatty)" stroke="#8c3c04" stroke-width="4"/>
+  <!-- Cheese slice -->
+  <polygon points="122,160 278,160 245,178 155,178" fill="#ffd83d" stroke="#c98e00" stroke-width="2.5"/>
+  <!-- Lettuce -->
+  <path d="M106 154 Q132 138 156 152 Q180 138 200 150 Q222 138 246 152 Q270 138 294 154 Q266 168 200 162 Q134 168 106 154 Z" fill="#58bd4d" stroke="#2d7026" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Top bun -->
+  <path d="M110 144 C110 84 290 84 290 144 Z" fill="url(#bunShrimp)" stroke="#7a3b08" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#fff6d6">
+    <ellipse cx="164" cy="112" rx="5.5" ry="2.8" transform="rotate(-12 164 112)"/>
+    <ellipse cx="200" cy="102" rx="5.5" ry="2.8"/>
+    <ellipse cx="236" cy="112" rx="5.5" ry="2.8" transform="rotate(12 236 112)"/>
+  </g>
+</svg>

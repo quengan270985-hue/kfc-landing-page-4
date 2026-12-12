@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Salad bắp cải KFC">
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.08"/>
+  <ellipse cx="200" cy="242" rx="84" ry="14" fill="#000000" opacity="0.1"/>
+  <!-- Bowl -->
+  <path d="M108 148 L292 148 L268 228 C258 242 232 246 200 246 C168 246 142 242 132 228 Z" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M114 162 L286 162 L280 182 L120 182 Z" fill="#e4002b"/>
+  <!-- Coleslaw mound -->
+  <path d="M122 148 C126 98 164 82 200 82 C236 82 274 98 278 148 Z" fill="#e8f7d4" stroke="#9ec979" stroke-width="3.5"/>
+  <!-- Cabbage & Carrot shreds -->
+  <g stroke-width="4" stroke-linecap="round">
+    <path d="M148 124 Q170 108 192 122" fill="none" stroke="#62b548"/>
+    <path d="M206 116 Q228 104 248 120" fill="none" stroke="#62b548"/>
+    <path d="M164 138 Q195 126 226 138" fill="none" stroke="#7bc95c"/>
+    <path d="M162 108 L184 114" stroke="#ff7b24"/>
+    <path d="M214 130 L238 126" stroke="#ff7b24"/>
+    <path d="M188 98 L208 104" stroke="#ff7b24"/>
+  </g>
+</svg>

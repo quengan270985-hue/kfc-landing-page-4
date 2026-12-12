@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Combo Gia Đình 5 miếng KFC">
+  <circle cx="200" cy="155" r="120" fill="#e4002b" opacity="0.09"/>
+  <!-- 2 Pepsi cups (back) -->
+  <g transform="translate(110, -10) scale(0.68)">
+    <polygon points="148,102 252,102 238,242 162,242" fill="#004c9c" stroke="#1f1f1f" stroke-width="4"/>
+    <ellipse cx="200" cy="100" rx="56" ry="12" fill="#ffffff" stroke="#1f1f1f" stroke-width="4"/>
+    <circle cx="200" cy="172" r="24" fill="#ffffff"/>
+  </g>
+  <g transform="translate(148, 8) scale(0.68)">
+    <polygon points="148,102 252,102 238,242 162,242" fill="#004c9c" stroke="#1f1f1f" stroke-width="4"/>
+    <ellipse cx="200" cy="100" rx="56" ry="12" fill="#ffffff" stroke="#1f1f1f" stroke-width="4"/>
+    <circle cx="200" cy="172" r="24" fill="#ffffff"/>
+  </g>
+  <!-- Fries (back left) -->
+  <g transform="translate(-62, 20) scale(0.72)">
+    <g fill="#f5b427" stroke="#9e6200" stroke-width="3">
+      <rect x="144" y="56" width="18" height="90" rx="4" transform="rotate(-10 153 101)"/>
+      <rect x="178" y="46" width="18" height="95" rx="4"/>
+      <rect x="212" y="56" width="18" height="90" rx="4" transform="rotate(10 221 101)"/>
+    </g>
+    <path d="M126 125 Q200 148 274 125 L254 244 Q200 254 146 244 Z" fill="#e4002b" stroke="#8a0019" stroke-width="4"/>
+    <path d="M188 139 L212 139 L208 249 L192 249 Z" fill="#ffffff"/>
+  </g>
+  <!-- KFC Bucket (Center Foreground) -->
+  <g transform="translate(115, 76)">
+    <g fill="#e58922" stroke="#7a3204" stroke-width="3.5">
+      <ellipse cx="48" cy="48" rx="30" ry="22" transform="rotate(-18 48 48)"/>
+      <ellipse cx="102" cy="46" rx="30" ry="22" transform="rotate(16 102 46)"/>
+      <ellipse cx="76" cy="34" rx="34" ry="24"/>
+    </g>
+    <polygon points="14,56 138,56 122,166 30,166" fill="#ffffff" stroke="#1f1f1f" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="23,60 44,60 52,162 34,162" fill="#e4002b"/>
+    <polygon points="65,60 87,60 87,162 65,162" fill="#e4002b"/>
+    <polygon points="108,60 129,60 118,162 100,162" fill="#e4002b"/>
+    <rect x="8" y="46" width="136" height="15" rx="7" fill="#ffffff" stroke="#1f1f1f" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+id,name,category,price,unit,description,image,is_featured,available
+KFC01,Gà rán,Gà rán,45000,Miếng,"Lớp vỏ vàng giòn rụm, thịt gà mềm mọng đậm đà hương vị truyền thống.",images/ga-ran.svg,TRUE,TRUE
+KFC02,Gà giòn cay,Gà rán,42000,Miếng,Gà rán tẩm bột giòn rụm với vị cay nồng hấp dẫn.,images/ga-gion-cay.svg,TRUE,TRUE
+KFC03,Gà rán không xương (3 miếng),Gà rán,45000,Phần,"Thịt ức gà phi lê chiên giòn tiện lợi, dễ ăn cho mọi lứa tuổi.",images/ga-khong-xuong.svg,FALSE,TRUE
+KFC04,Cánh gà giòn cay (3 miếng),Gà rán,52000,Phần,Cánh gà chiên giòn nóng hổi thấm đều gia vị cay nhẹ.,images/canh-ga.svg,FALSE,TRUE
+KFC05,Burger Zinger,Burger & Cơm,55000,Cái,Burger kẹp phi lê gà giòn cay cùng xà lách tươi và sốt mayonnaise.,images/burger-zinger.svg,TRUE,TRUE
+KFC06,Burger Tôm,Burger & Cơm,48000,Cái,Nhân tôm chiên giòn vàng ruộm kết hợp sốt tartar béo ngậy.,images/burger-tom.svg,FALSE,TRUE
+KFC07,Cơm gà quay tiêu,Burger & Cơm,49000,Phần,Cơm trắng dẻo ăn kèm đùi gà quay sốt tiêu đen đậm vị.,images/com-ga-quay-tieu.svg,FALSE,TRUE
+KFC08,Khoai tây chiên,Món ăn kèm,20000,Phần,"Khoai tây chiên giòn tan bên ngoài, bùi thơm bên trong ăn kèm tương ớt.",images/khoai-tay-chien.svg,TRUE,TRUE
+KFC09,Khoai tây nghiền,Món ăn kèm,18000,Phần,Khoai tây nghiền mịn béo ngậy phủ sốt gravy đặc trưng KFC.,images/khoai-tay-nghien.svg,FALSE,TRUE
+KFC10,Salad bắp cải,Món ăn kèm,18000,Phần,Bắp cải và cà rốt thái sợi trộn sốt chua ngọt thanh mát.,images/salad-bap-cai.svg,FALSE,TRUE
+KFC11,Bánh trứng Egg Tart,Tráng miệng,22000,Cái,Vỏ bánh ngàn lớp giòn xốp ôm trọn nhân kem trứng nướng thơm lừng.,images/egg-tart.svg,FALSE,TRUE
+KFC12,Pepsi,Đồ uống,10000,Ly,"Nước ngọt có ga mát lạnh sảng khoái, giải nhiệt hoàn hảo cùng gà rán.",images/pepsi.svg,TRUE,TRUE
+KFC13,Trà đào,Đồ uống,25000,Ly,Trà đào thanh mát kết hợp miếng đào giòn ngọt dịu.,images/tra-dao.svg,FALSE,TRUE
+KFC14,Combo Gà Rán 1 Người,Combo,85000,Combo,"Gồm 2 miếng gà rán giòn, 1 phần khoai tây chiên vừa và 1 ly Pepsi.",images/combo-1-nguoi.svg,TRUE,TRUE
+KFC15,Combo Gia Đình (5 miếng),Combo,199000,Combo,"Gồm 5 miếng gà rán, 2 phần khoai tây chiên, 1 salad bắp cải và 3 ly Pepsi.",images/combo-gia-dinh.svg,TRUE,TRUE
+KFC16,test Combo Gia Đình (5 miếng),Combo,199000,Combo,"Gồm 5 miếng gà rán, 2 phần khoai tây chiên, 1 salad bắp cải và 3 ly Pepsi.",images/combo-gia-dinh.svg,TRUE,TRUE
+KFC17,test n??c ng?t,Combo,20000,Combo,n??c ng?t,images/combo-gia-dinh.svg,TRUE,TRUE

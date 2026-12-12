@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Burger Zinger KFC">
+  <defs>
+    <linearGradient id="bunTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7b955"/>
+      <stop offset="100%" stop-color="#d68122"/>
+    </linearGradient>
+    <linearGradient id="zingerPatty" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e36d19"/>
+      <stop offset="100%" stop-color="#b84208"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="155" r="118" fill="#e4002b" opacity="0.08"/>
+  <ellipse cx="200" cy="246" rx="108" ry="16" fill="#000000" opacity="0.1"/>
+  <!-- Bottom bun -->
+  <path d="M108 198 L292 198 L286 222 C282 236 250 242 200 242 C150 242 118 236 114 222 Z" fill="url(#bunTop)" stroke="#7a3b08" stroke-width="4"/>
+  <!-- Crispy chicken fillet -->
+  <path d="M96 172 C96 156 120 150 200 150 C280 150 304 156 304 172 C304 190 278 200 200 200 C122 200 96 190 96 172 Z" fill="url(#zingerPatty)" stroke="#6e2204" stroke-width="4"/>
+  <!-- Fresh lettuce -->
+  <path d="M102 152 Q125 136 148 150 Q174 134 200 148 Q226 134 252 150 Q275 136 298 152 Q272 168 242 158 Q200 170 158 158 Q128 168 102 152 Z" fill="#52b748" stroke="#2d7026" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Mayo sauce -->
+  <path d="M132 140 Q165 152 200 140 Q235 152 268 140" fill="none" stroke="#fff9d6" stroke-width="8" stroke-linecap="round"/>
+  <!-- Top sesame bun -->
+  <path d="M106 140 C106 80 294 80 294 140 Z" fill="url(#bunTop)" stroke="#7a3b08" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Sesame seeds -->
+  <g fill="#fff6d6">
+    <ellipse cx="155" cy="108" rx="6" ry="3" transform="rotate(-15 155 108)"/>
+    <ellipse cx="195" cy="98" rx="6" ry="3"/>
+    <ellipse cx="235" cy="108" rx="6" ry="3" transform="rotate(15 235 108)"/>
+    <ellipse cx="175" cy="122" rx="5.5" ry="2.8" transform="rotate(-8 175 122)"/>
+    <ellipse cx="222" cy="122" rx="5.5" ry="2.8" transform="rotate(10 222 122)"/>
+  </g>
+</svg>
